@@ -1,0 +1,3 @@
+Python was released in 1991.
+Java was released in 1995.
+Python became more popular later because of AI, automation and data science.

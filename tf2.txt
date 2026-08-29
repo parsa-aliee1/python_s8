@@ -1,0 +1,5 @@
+Object-Oriented Programming
+Functional Programming
+Procedural Programming
+The popularity of python has grown among people of ages and industries alike over the past few years. Because of its simplicity and efficiency in specific applications, it is used by top-performing technology companies today.
+If you master this language, you’ll discover many amazing things about it. It would be premature to call yourself an expert in Python if you do not know some interesting facts that you could share at your next meeting.

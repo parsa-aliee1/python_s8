@@ -1,0 +1,8 @@
+Python was released in 1991.
+Java was released in 1995.
+Python became more popular later because of AI, automation and data science.
+Executes vectorized operations 10 to 100 times faster than standard Python loops.
+Uses homogeneous arrays to store large datasets more compactly than Python lists.
+Provides optimized functions for linear algebra, Fourier transforms and matrix manipulations.
+Includes robust tools for statistics, random number generation and missing data management.
+Expresses complex math in single-line commands, eliminating the need for manual, nested loops.
